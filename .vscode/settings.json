@@ -1,0 +1,5 @@
+{
+  "github.copilot.enable": { "*": false },
+  "editor.quickSuggestions": { "other": "off", "comments": "off", "strings": "off" },
+  "editor.inlineSuggest.enabled": false
+}
